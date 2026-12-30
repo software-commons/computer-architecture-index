@@ -1,0 +1,58 @@
+[
+  {
+    "operation": "require-stall",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "neededCycle": 1,
+      "forwarded": true,
+      "depends": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "require-stall",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "neededCycle": 3,
+      "forwarded": true,
+      "depends": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "require-stall",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "neededCycle": 2,
+      "forwarded": true,
+      "depends": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "require-stall",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "neededCycle": 1,
+      "forwarded": true,
+      "depends": true
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  }
+]

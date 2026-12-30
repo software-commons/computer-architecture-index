@@ -1,0 +1,137 @@
+[
+  {
+    "operation": "resolve-lower-level",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "access": "load",
+      "first": "miss",
+      "second": "hit",
+      "servedBy": "L2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "resolve-lower-level",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "access": "load",
+      "first": "miss",
+      "second": "unknown",
+      "servedBy": "L2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "resolve-lower-level",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "access": "load",
+      "first": "miss",
+      "second": "miss",
+      "servedBy": "memory"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "resolve-lower-level",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "access": "load",
+      "first": "miss",
+      "second": "hit",
+      "servedBy": "L2"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "resolve-lower-level",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "access": "load",
+      "first": "miss",
+      "second": "unknown",
+      "servedBy": "memory"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "resolve-lower-level",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "access": "load",
+      "first": "miss",
+      "second": "miss",
+      "servedBy": "L2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "resolve-lower-level",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "access": "load",
+      "first": "miss",
+      "second": "hit",
+      "servedBy": "memory"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "resolve-lower-level",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "access": "store",
+      "first": "miss",
+      "second": "hit",
+      "servedBy": "L2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "resolve-lower-level",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "access": "load",
+      "first": "hit",
+      "second": "hit",
+      "servedBy": "L2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  }
+]

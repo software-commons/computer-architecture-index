@@ -1,0 +1,182 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "computer-architecture-index-fixture-admit-throughput-sample",
+  "edition": "0.1.0",
+  "source": "56dea4ac6ff249686bd9b3861ed54657054b27fd6d9dfc7d9285c648618e0177",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "A throughput sample for this stall model requires a matching configuration and workload, a retired instruction count and a measured cycle interval. The mechanism alone provides no rate.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "computer-architecture-index/admit-throughput-sample",
+    "edition": "0.1.0",
+    "fields": {
+      "model": "string",
+      "workload": "string",
+      "forwarding": "boolean"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "admit-throughput-sample": {
+        "kind": "rule",
+        "explanation": "A throughput sample for this stall model requires a matching configuration and workload, a retired instruction count and a measured cycle interval. The mechanism alone provides no rate.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "model": "string",
+          "workload": "string",
+          "forwarding": "boolean",
+          "measured": "boolean",
+          "cycles": "integer",
+          "retired": "integer"
+        },
+        "expression": {
+          "all": [
+            {
+              "eq": [
+                {
+                  "input": "model"
+                },
+                {
+                  "field": "model"
+                }
+              ]
+            },
+            {
+              "eq": [
+                {
+                  "input": "workload"
+                },
+                {
+                  "field": "workload"
+                }
+              ]
+            },
+            {
+              "eq": [
+                {
+                  "input": "forwarding"
+                },
+                {
+                  "field": "forwarding"
+                }
+              ]
+            },
+            {
+              "input": "measured"
+            },
+            {
+              "lte": [
+                {
+                  "const": 1
+                },
+                {
+                  "input": "cycles"
+                }
+              ]
+            },
+            {
+              "lte": [
+                {
+                  "const": 0
+                },
+                {
+                  "input": "retired"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/admit-throughput-sample/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/admit-throughput-sample/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/admit-throughput-sample/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "model": {
+          "value": "in-order",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "workload": {
+          "value": "scan",
+          "evidence": [
+            "premise"
+          ]
+        },
+        "forwarding": {
+          "value": true,
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "model": {
+          "value": "in-order",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "workload": {
+          "value": "scan",
+          "evidence": [
+            "conflict"
+          ]
+        },
+        "forwarding": {
+          "value": true,
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    }
+  ]
+}

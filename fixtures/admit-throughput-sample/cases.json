@@ -1,0 +1,172 @@
+[
+  {
+    "operation": "admit-throughput-sample",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "model": "in-order",
+      "workload": "scan",
+      "forwarding": true,
+      "measured": true,
+      "cycles": 120,
+      "retired": 80
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "admit-throughput-sample",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "model": "in-order",
+      "workload": "scan",
+      "forwarding": true,
+      "measured": false,
+      "cycles": 120,
+      "retired": 80
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "admit-throughput-sample",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "model": "in-order",
+      "workload": "scan",
+      "forwarding": true,
+      "measured": true,
+      "cycles": 1,
+      "retired": 0
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "admit-throughput-sample",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "model": "in-order",
+      "workload": "scan",
+      "forwarding": true,
+      "measured": true,
+      "cycles": 120,
+      "retired": 80
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "admit-throughput-sample",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "model": "in-order",
+      "workload": "",
+      "forwarding": true,
+      "measured": false,
+      "cycles": 0,
+      "retired": 80
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "admit-throughput-sample",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "model": "in-order",
+      "workload": "",
+      "forwarding": true,
+      "measured": true,
+      "cycles": 120,
+      "retired": 80
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "admit-throughput-sample",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "model": "in-order",
+      "workload": "scan",
+      "forwarding": true,
+      "measured": true,
+      "cycles": 0,
+      "retired": 80
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "admit-throughput-sample",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "model": "in-order",
+      "workload": "scan",
+      "forwarding": true,
+      "measured": true,
+      "cycles": 120,
+      "retired": -1
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "admit-throughput-sample",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "model": "out-of-order",
+      "workload": "scan",
+      "forwarding": true,
+      "measured": true,
+      "cycles": 120,
+      "retired": 80
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "admit-throughput-sample",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "model": "in-order",
+      "workload": "scan",
+      "forwarding": false,
+      "measured": true,
+      "cycles": 120,
+      "retired": 80
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  }
+]

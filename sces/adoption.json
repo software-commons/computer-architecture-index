@@ -1,0 +1,93 @@
+{
+  "policy": "SCES-1.0",
+  "policy_sha256": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+  "repository": "software-commons/computer-architecture-index",
+  "mode": "index",
+  "predicates": {
+    "identity": {
+      "scope_dimensions": [
+        "mechanism",
+        "organization",
+        "configuration"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "overfill-set": {
+      "scope_dimensions": [
+        "mechanism",
+        "organization",
+        "configuration",
+        "ways",
+        "policy"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "require-stall": {
+      "scope_dimensions": [
+        "mechanism",
+        "organization",
+        "configuration",
+        "normal-cycle",
+        "forward-cycle"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "resolve-lower-level": {
+      "scope_dimensions": [
+        "mechanism",
+        "organization",
+        "configuration",
+        "access",
+        "cache",
+        "memory"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "admit-throughput-sample": {
+      "scope_dimensions": [
+        "mechanism",
+        "organization",
+        "configuration",
+        "model",
+        "workload",
+        "forwarding"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "computer-architecture-index-fixture-overfill-set",
+  "edition": "0.1.0",
+  "source": "a4b67a59a544d7f19519fdfc6aa0f1780e8c55eb2f64367c71c4e96a08e901fe",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "Distinct live lines mapping to one set cannot all reside when their count exceeds the number of ways. Equality still fits.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "computer-architecture-index/overfill-set",
+    "edition": "0.1.0",
+    "fields": {
+      "ways": "integer",
+      "policy": "string"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "overfill-set": {
+        "kind": "rule",
+        "explanation": "Distinct live lines mapping to one set cannot all reside when their count exceeds the number of ways. Equality still fits.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "distinctLines": "integer",
+          "sameSet": "boolean"
+        },
+        "expression": {
+          "all": [
+            {
+              "eq": [
+                {
+                  "field": "policy"
+                },
+                {
+                  "const": "set-associative"
+                }
+              ]
+            },
+            {
+              "input": "sameSet"
+            },
+            {
+              "lt": [
+                {
+                  "field": "ways"
+                },
+                {
+                  "input": "distinctLines"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/overfill-set/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/overfill-set/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/overfill-set/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "ways": {
+          "value": 4,
+          "evidence": [
+            "premise"
+          ]
+        },
+        "policy": {
+          "value": "set-associative",
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "ways": {
+          "value": 4,
+          "evidence": [
+            "conflict"
+          ]
+        },
+        "policy": {
+          "value": "set-associative",
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    }
+  ]
+}
