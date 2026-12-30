@@ -2,7 +2,7 @@
 
 Explain how processor and memory mechanisms affect the execution of software.
 
-The [adoption proposal](ADOPTION.md) includes executable, synthetic examples for overfill-set, require-stall. The charter below describes intended coverage. Research, protected adoption, qualification and distribution remain open.
+The [adoption proposal](ADOPTION.md) includes executable, synthetic examples for overfill-set, require-stall, resolve-lower-level, admit-throughput-sample. The charter below describes intended coverage. Research, protected adoption, qualification and distribution remain open.
 
 ## Intended coverage
 

@@ -19,6 +19,8 @@ Contrast capacity and conflict evictions with equal line counts. Change associat
 
 - [overfill-set](fixtures/overfill-set/knowledge.json) — Distinct live lines mapping to one set cannot all reside when their count exceeds the number of ways. Equality still fits. The conflict case disputes `ways`.
 - [require-stall](fixtures/require-stall/knowledge.json) — In this in-order model a true dependency stalls when operands arrive after the consumer needs them. Forwarding changes the arrival cycle. The conflict case disputes `forwardCycle`.
+- [resolve-lower-level](fixtures/resolve-lower-level/knowledge.json) — In a serial two-cache lookup, a first-level miss needs an observed second-level result to identify the service level. A second miss routes to memory. Latency remains unestimated. The conflict case disputes `cache`.
+- [admit-throughput-sample](fixtures/admit-throughput-sample/knowledge.json) — A throughput sample for this stall model requires a matching configuration and workload, a retired instruction count and a measured cycle interval. The mechanism alone provides no rate. The conflict case disputes `workload`.
 
 The supported state models a premise inside a synthetic fixture only.
 Source is SHA-256 of the compact, sorted JSON array containing the records array

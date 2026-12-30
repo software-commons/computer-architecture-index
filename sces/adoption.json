@@ -52,6 +52,42 @@
         "derived"
       ],
       "targeted_review": true
+    },
+    "resolve-lower-level": {
+      "scope_dimensions": [
+        "mechanism",
+        "organization",
+        "configuration",
+        "access",
+        "cache",
+        "memory"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "admit-throughput-sample": {
+      "scope_dimensions": [
+        "mechanism",
+        "organization",
+        "configuration",
+        "model",
+        "workload",
+        "forwarding"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
     }
   }
 }

@@ -1,0 +1,199 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "computer-architecture-index-fixture-resolve-lower-level",
+  "edition": "0.1.0",
+  "source": "06220c549b964e9a93e637e415049a68349bb09dfe555b098fa72ca0cc13ad39",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "In a serial two-cache lookup, a first-level miss needs an observed second-level result to identify the service level. A second miss routes to memory. Latency remains unestimated.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "computer-architecture-index/resolve-lower-level",
+    "edition": "0.1.0",
+    "fields": {
+      "access": "string",
+      "cache": "string",
+      "memory": "string"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "resolve-lower-level": {
+        "kind": "rule",
+        "explanation": "In a serial two-cache lookup, a first-level miss needs an observed second-level result to identify the service level. A second miss routes to memory. Latency remains unestimated.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "access": "string",
+          "first": "string",
+          "second": "string",
+          "servedBy": "string"
+        },
+        "expression": {
+          "all": [
+            {
+              "eq": [
+                {
+                  "input": "access"
+                },
+                {
+                  "field": "access"
+                }
+              ]
+            },
+            {
+              "eq": [
+                {
+                  "input": "first"
+                },
+                {
+                  "const": "miss"
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "all": [
+                    {
+                      "eq": [
+                        {
+                          "input": "second"
+                        },
+                        {
+                          "const": "hit"
+                        }
+                      ]
+                    },
+                    {
+                      "eq": [
+                        {
+                          "input": "servedBy"
+                        },
+                        {
+                          "field": "cache"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "all": [
+                    {
+                      "eq": [
+                        {
+                          "input": "second"
+                        },
+                        {
+                          "const": "miss"
+                        }
+                      ]
+                    },
+                    {
+                      "eq": [
+                        {
+                          "input": "servedBy"
+                        },
+                        {
+                          "field": "memory"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/resolve-lower-level/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/resolve-lower-level/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/resolve-lower-level/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "access": {
+          "value": "load",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "cache": {
+          "value": "L2",
+          "evidence": [
+            "premise"
+          ]
+        },
+        "memory": {
+          "value": "memory",
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "access": {
+          "value": "load",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "cache": {
+          "value": "L2",
+          "evidence": [
+            "conflict"
+          ]
+        },
+        "memory": {
+          "value": "memory",
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    }
+  ]
+}
