@@ -1,0 +1,146 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "computer-architecture-index-fixture-require-stall",
+  "edition": "0.1.0",
+  "source": "a5407b64d65951e806a18e8440bdffd8942a755c762a838ce766723f01ae4181",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "In this in-order model a true dependency stalls when operands arrive after the consumer needs them. Forwarding changes the arrival cycle.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "computer-architecture-index/require-stall",
+    "edition": "0.1.0",
+    "fields": {
+      "normalCycle": "integer",
+      "forwardCycle": "integer"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "require-stall": {
+        "kind": "rule",
+        "explanation": "In this in-order model a true dependency stalls when operands arrive after the consumer needs them. Forwarding changes the arrival cycle.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "neededCycle": "integer",
+          "forwarded": "boolean",
+          "depends": "boolean"
+        },
+        "expression": {
+          "all": [
+            {
+              "input": "depends"
+            },
+            {
+              "lte": [
+                {
+                  "const": 0
+                },
+                {
+                  "input": "neededCycle"
+                }
+              ]
+            },
+            {
+              "lt": [
+                {
+                  "input": "neededCycle"
+                },
+                {
+                  "if": [
+                    {
+                      "input": "forwarded"
+                    },
+                    {
+                      "field": "forwardCycle"
+                    },
+                    {
+                      "field": "normalCycle"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/require-stall/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/require-stall/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/require-stall/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "normalCycle": {
+          "value": 5,
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "forwardCycle": {
+          "value": 3,
+          "evidence": [
+            "premise"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "normalCycle": {
+          "value": 5,
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "forwardCycle": {
+          "value": 3,
+          "evidence": [
+            "conflict"
+          ]
+        }
+      }
+    }
+  ]
+}

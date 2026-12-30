@@ -1,0 +1,54 @@
+[
+  {
+    "operation": "overfill-set",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "distinctLines": 7,
+      "sameSet": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "overfill-set",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "distinctLines": 4,
+      "sameSet": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "overfill-set",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "distinctLines": 5,
+      "sameSet": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "overfill-set",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "distinctLines": 7,
+      "sameSet": true
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  }
+]
