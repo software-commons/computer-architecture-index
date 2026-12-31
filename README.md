@@ -45,6 +45,10 @@ the skewed policy at the same gem5 revision. The puzzle adds its own
 placement rule. No simulator was run. The [second snapshot](registry/coverage/snapshots/cache-indexing-02.json)
 keeps all three leads open.
 
+The [independent review](research/cache-indexing-02-review.md) checks the
+six source bindings and shows why counting all available slots can miss
+a conflict within a smaller group of lines. The finding remains provisional.
+
 ## Intended coverage
 
 Cache organization, memory hierarchy, instruction execution, hardware scheduling and conditional performance characteristics.

@@ -1,0 +1,130 @@
+{
+  "challenge_files": [
+    {
+      "blob": "fd250a0ac1f31f4c90864d8987e0b9fba2bbebce",
+      "locator": "https://github.com/gem5/gem5/blob/63d25922a2db14643f132c0f62a224c7f7991c49/src/mem/cache/tags/indexing_policies/set_associative.cc",
+      "retrieved_at": "2026-12-31T08:38:35Z",
+      "sha256": "ad6edfcd40a4a34d3f5a16448a224e2cf706711c84954c193636d010253d47d9"
+    },
+    {
+      "blob": "c93ef12fdb9bbbd9e3eb794d50ecfe5c3098fef3",
+      "locator": "https://github.com/gem5/gem5/blob/63d25922a2db14643f132c0f62a224c7f7991c49/src/mem/cache/tags/indexing_policies/set_associative.hh",
+      "retrieved_at": "2026-12-31T08:38:45Z",
+      "sha256": "a05af066e4c511f35337d8aa40a95dae61cf72eb07bdec56b21ea5286ac5aef1"
+    },
+    {
+      "blob": "913455fca0004ccfb6fe9443c5b77c3562910012",
+      "locator": "https://github.com/gem5/gem5/blob/63d25922a2db14643f132c0f62a224c7f7991c49/src/base/types.hh",
+      "retrieved_at": "2026-12-31T08:38:51Z",
+      "sha256": "3583bf1d394c7565355c28df0533e8890f2b8f4b3862348adc040ba023e08e9d"
+    },
+    {
+      "blob": "7f73f6bf69906a1d19f1a4705d9c84ea0a0fc7c1",
+      "locator": "https://github.com/gem5/gem5/blob/63d25922a2db14643f132c0f62a224c7f7991c49/SConstruct",
+      "retrieved_at": "2026-12-31T08:38:52Z",
+      "sha256": "be0241e6a8bcd6da7927662a13023d50fa707a019a8001209371af2ddc3d8853"
+    },
+    {
+      "blob": "719a35af55afe79b5109214370bfb65084420561",
+      "locator": "https://github.com/gem5/gem5/blob/63d25922a2db14643f132c0f62a224c7f7991c49/RELEASE-NOTES.md",
+      "retrieved_at": "2026-12-31T08:38:57Z",
+      "sha256": "0a5d49b6b5c97fcbb64c7bb7de32976aa2f11b7cfa11b45d9c1e18ffc5f417d8"
+    },
+    {
+      "blob": "9dbe3a2f268e1efc9b092450b1924a7ebc133b68",
+      "locator": "https://github.com/gem5/gem5/blob/63d25922a2db14643f132c0f62a224c7f7991c49/src/base/version.cc",
+      "retrieved_at": "2026-12-31T08:39:06Z",
+      "sha256": "b847675f83e36f07a62aac192bd587a0c9991886c1f834a4a9b092b19ac5ea8a"
+    }
+  ],
+  "commit_lookup": {
+    "date": "2024-12-07T08:02:57Z",
+    "html_url": "https://github.com/gem5/gem5/commit/63d25922a2db14643f132c0f62a224c7f7991c49",
+    "retrieved_at": "2026-12-31T08:38:04Z",
+    "sha": "63d25922a2db14643f132c0f62a224c7f7991c49"
+  },
+  "comparison": {
+    "checked_after_assessment": [
+      {
+        "blob": "2aa777a1f8e9b50e3a493714f678e24506ec965d",
+        "matched_ranges": 2,
+        "retrieved_at": "2026-12-31T08:42:02Z",
+        "sha256": "beeb156a5764329807fc446ba56994e86e7be0a73c741095e4c0495caa3a9814",
+        "source": {
+          "id": "gem5-index-config",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      {
+        "blob": "7bd3496b2c08888b2958a991bc881309440096bf",
+        "matched_ranges": 2,
+        "retrieved_at": "2026-12-31T08:42:03Z",
+        "sha256": "359e13e9dbc9d7154871566cebf439fb1a0bad2133903b6335964336f7c30b0f",
+        "source": {
+          "id": "gem5-index-base-hh",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      {
+        "blob": "566fe2dd4624133ce594031065d4b865a86be662",
+        "matched_ranges": 2,
+        "retrieved_at": "2026-12-31T08:42:03Z",
+        "sha256": "4fa714293b4d67fbb8eee20da0385cd3c8dbf4c6a5277e29a52338affbd78ec2",
+        "source": {
+          "id": "gem5-index-intmath-hh",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      {
+        "blob": "bceed60f4e2cd8aece9afe26d58ce5c329278ea4",
+        "matched_ranges": 2,
+        "retrieved_at": "2026-12-31T08:42:03Z",
+        "sha256": "04422ae522d9ad0f2a6c7af0346b852f5e9e17c22898553bfed498de827626df",
+        "source": {
+          "id": "gem5-index-bitfield-hh",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      {
+        "blob": "9e77aa91b7bda3f1d4d0a9b5ee17ec187f83fbdf",
+        "matched_ranges": 3,
+        "retrieved_at": "2026-12-31T08:42:04Z",
+        "sha256": "61efcab34b9a7eed06e7666f218ee9b53ff1325a708eedeb877003b1429360df",
+        "source": {
+          "id": "gem5-index-skewed-hh",
+          "kind": "source",
+          "revision": 1
+        }
+      },
+      {
+        "blob": "bef191adf06732dbcc3bc6aaa17baddad8a487e1",
+        "matched_ranges": 5,
+        "retrieved_at": "2026-12-31T08:42:04Z",
+        "sha256": "b110b676086dafa22ddbc063ef8738c9b3cb90cff2df57ac21b61bbcb197aaa1",
+        "source": {
+          "id": "gem5-index-skewed-cc",
+          "kind": "source",
+          "revision": 1
+        }
+      }
+    ],
+    "classification_sha256": "35ffeea4a458350a91bf017edc04076648c14b60c0c9112b81b90177af303dc8",
+    "completed": "2026-12-31T08:44:49.573245+00:00",
+    "decisions": 131072,
+    "passages": {
+      "path": "sces/artifacts/cache-indexing-02/passages.json",
+      "sha256": "77d4ab3f5cfb1af23d31fbca69f0f51c03143789e1c341d1161615bf8c24c79b"
+    },
+    "snapshot": {
+      "path": "registry/coverage/snapshots/cache-indexing-02.json",
+      "sha256": "915fd6a0e28470388cc2e87c703ca73b62beece9af30ab5709a1a48961814408"
+    },
+    "tree": "1e0a4cf05fb36729d0a4bc5f1f8ff2a5542434d4"
+  },
+  "execution": "01a2cb3e-5fb1-7352-b8d9-5dd30365ee15",
+  "file_tool": "mcp__codex_apps__github_fetch_file"
+}
