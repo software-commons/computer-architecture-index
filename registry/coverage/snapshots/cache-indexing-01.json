@@ -1,0 +1,143 @@
+{
+  "task": "cache-indexing-01",
+  "base": "5de183b6456dde2d7a8aee882b394f3b19cda851",
+  "cutoff": "2026-12-31T05:47:11Z",
+  "predecessor": null,
+  "ecosystem": "gem5 v24.1.0.0, generic address-keyed SetAssociative",
+  "method": "Directed inspection of one proposed subject and one planned challenge. Followed the project guide, release, implementation and correction leads. Discovery cutoff excludes later review activity.",
+  "exclusions": [
+    "Real hardware, execution and performance",
+    "Other editions and a census of indexing policies"
+  ],
+  "inaccessible": [
+    "Raw and rendered GitHub web paths failed during research. Supporting source text was available through the GitHub connector."
+  ],
+  "reconciliation": "Compare commit, key and implementation symbol. Keep skewed and tagged policies separate. Only the planned pair counts toward initial coverage.",
+  "planned": [
+    "bab062c69c2c45578f3f769a6e8ad64a",
+    "d62a62977da04d4d965188c51bdc4a00"
+  ],
+  "inspected": [
+    "bab062c69c2c45578f3f769a6e8ad64a",
+    "d62a62977da04d4d965188c51bdc4a00"
+  ],
+  "incidental": [
+    "b47a7e3baf324594aa04b116d6b0cf6a"
+  ],
+  "dispositions": {
+    "open": 3,
+    "admitted": 0,
+    "rejected": 0,
+    "duplicate": 0
+  },
+  "depth": {
+    "subject": "bab062c69c2c45578f3f769a6e8ad64a",
+    "examined": [
+      "Address-to-set definition",
+      "Candidate row width"
+    ],
+    "verified": [
+      "Two source readings checked by separate executions against the same upstream implementation"
+    ],
+    "unresolved": [
+      "Admission, applicability to a configured cache and authority to publish"
+    ],
+    "inapplicable": [
+      "Pipeline forwarding and target-specific binding for these two definition questions"
+    ],
+    "outside": [
+      "Actual residency, victim selection, throughput, builds and timing"
+    ],
+    "qualified": 0
+  },
+  "evidence": [
+    {
+      "path": "registry/candidates/b47a7e3baf324594aa04b116d6b0cf6a.json",
+      "sha256": "f36b3ea7617094e28d994a9a4079b8b5ae08b5aae9a40dfcb41aabc4396f0a7f"
+    },
+    {
+      "path": "registry/candidates/bab062c69c2c45578f3f769a6e8ad64a.json",
+      "sha256": "5e98bb76fc299ab9342a0d18fda29f17a0adab144dd44d95962821f1d069775d"
+    },
+    {
+      "path": "registry/candidates/d62a62977da04d4d965188c51bdc4a00.json",
+      "sha256": "82a07aa45af05e53b138696a98c66940353f1929282108115b8caefdf0e59097"
+    },
+    {
+      "path": "sces/artifacts/cache-indexing-01/research.jsonl",
+      "sha256": "46b2e0c0a0bc814fbf4f489c7a0132689bf59cb9a9ffcc81e77c1582b802972d"
+    },
+    {
+      "path": "sces/artifacts/cache-indexing-01/review-calculations.json",
+      "sha256": "258ccc660d6c7e1a2182d9d8da84b5b6d67ed86214d0248ce9dd13c90584ad21"
+    },
+    {
+      "path": "sces/artifacts/cache-indexing-01/review.jsonl",
+      "sha256": "8ece86f3efd29bcbe9db7d34d06722254d38e7ec33420d5cd1c64ce709ba9a73"
+    },
+    {
+      "path": "sces/records/claim/gem5-set-index--1.json",
+      "sha256": "7c27dcd40dc267082e6e26b7bc6ccc4dfc4df925b6f9493ff624cb9e947d745c"
+    },
+    {
+      "path": "sces/records/claim/gem5-set-ways--1.json",
+      "sha256": "d652efee7f5c6b042642d7b18d2d4346f690d2d36e5af1ea501b7fd84f9fb264"
+    },
+    {
+      "path": "sces/records/dependency/gem5-set-index-base-hh--1.json",
+      "sha256": "ca73ae103678d8f17be11ccc9bdb3e7c521206020e6eee1c59372c1a96c88de7"
+    },
+    {
+      "path": "sces/records/dependency/gem5-set-index-config--1.json",
+      "sha256": "4a8de9844f6ff4e77d475301325c79cd5790d70e80709a10a4d5474851978497"
+    },
+    {
+      "path": "sces/records/dependency/gem5-set-index-set-associative-cc--1.json",
+      "sha256": "aa6497ad27b869c722da0349fe9a524842a641ef1eb21ebdbe9b870429c74712"
+    },
+    {
+      "path": "sces/records/dependency/gem5-set-ways-base-hh--1.json",
+      "sha256": "7dc0d42c3453a3ea315668a87eafc13d5206a87a165ae5f9b06b13baec6244db"
+    },
+    {
+      "path": "sces/records/dependency/gem5-set-ways-set-associative-cc--1.json",
+      "sha256": "9019ab6745e2db682917c4c893df33fb74ba55a771b7cf97d1d83b762f14a7ed"
+    },
+    {
+      "path": "sces/records/dependency/gem5-set-ways-set-associative-hh--1.json",
+      "sha256": "d535cbb7b35851633f395c0f16f4e663a9c178d8446328b46432182a1bf09cf8"
+    },
+    {
+      "path": "sces/records/source/gem5-index-base-hh--1.json",
+      "sha256": "a64ac0eeba2a8a6f60960ad49080d3abff32d6b21478f3d5b236a658a4a9c696"
+    },
+    {
+      "path": "sces/records/source/gem5-index-config--1.json",
+      "sha256": "8eb67e9a77f38d0685cb37618c11e65812f66af1bdb8d954aa5b65babee0c32c"
+    },
+    {
+      "path": "sces/records/source/gem5-index-set-associative-cc--1.json",
+      "sha256": "6e1470694202513d76eba0f507112e8c00da08cfa50eb03abcdab6847bf6b911"
+    },
+    {
+      "path": "sces/records/source/gem5-index-set-associative-hh--1.json",
+      "sha256": "0fe9564c758a3d0118c91298d1cd6043cb6c060f0d703733b2fcde405a615383"
+    },
+    {
+      "path": "sces/records/verification/gem5-set-index-research--1.json",
+      "sha256": "d6be3e11ebda49a5c1765237bc3762e1d0eddd15182c40e3c4b72313dc9df555"
+    },
+    {
+      "path": "sces/records/verification/gem5-set-index-review--1.json",
+      "sha256": "2aa3afe7f8a2dfdeb1985391fd4a895410d29aeb3b7dd7d68bc691f7d0e6e2f6"
+    },
+    {
+      "path": "sces/records/verification/gem5-set-ways-research--1.json",
+      "sha256": "2fb456229ab9f8e4ea7e276712139d3358e151c909f0c6ba8f9d5039035eea77"
+    },
+    {
+      "path": "sces/records/verification/gem5-set-ways-review--1.json",
+      "sha256": "b57e95b3eae260f31538d1668a2dc4e065389285748bf459f99988288bffa1e0"
+    }
+  ]
+}
