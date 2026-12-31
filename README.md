@@ -49,6 +49,29 @@ The [independent review](research/cache-indexing-02-review.md) checks the
 six source bindings and shows why counting all available slots can miss
 a conflict within a smaller group of lines. The finding remains provisional.
 
+## Does choosing a row determine a match?
+
+Replay the [provisional tagged lookup](sces/records/claim/gem5-tagged-lookup--1.json)
+with Python 3.12 from the repository root. Only local files are needed.
+
+~~~sh
+python -B tools/replay_cache_indexing_03.py
+~~~
+
+In the [review examples](sces/artifacts/cache-indexing-03/review-calculations.json),
+byte 88 selects row 3 and tag 2. Both ways hold that tag. Switching the query
+flag changes which way matches while leaving the row unchanged.
+
+The replay checks 65,536 ordered key pairs and 74,752 queries with one
+designated row. The [independent review](sces/records/verification/gem5-tagged-lookup-review--1.json)
+also tests 102,400 queries allowing duplicate matches and stale labels.
+The first way wins a tie, so the duplicate count is part of the first-way total.
+
+These checks cover fixed entries in the stated configuration only. They
+do not run gem5, establish reachable states, predict hardware behavior,
+replay separate transfer or sector controls, or authenticate the source
+inspections. The replay confers no qualification.
+
 ## Intended coverage
 
 Cache organization, memory hierarchy, instruction execution, hardware scheduling and conditional performance characteristics.
