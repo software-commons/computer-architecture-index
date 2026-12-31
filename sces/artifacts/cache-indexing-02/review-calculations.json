@@ -1,0 +1,237 @@
+{
+  "classification_encoding": "one byte per mask 0..65535, conventional feasible bit 0, skew feasible bit 1",
+  "classification_sha256": "35ffeea4a458350a91bf017edc04076648c14b60c0c9112b81b90177af303dc8",
+  "conventional": {
+    "feasible": 14641,
+    "first_such_example": [
+      0,
+      1,
+      4,
+      8
+    ],
+    "infeasible_with_sufficient_total_neighbors": 18944,
+    "placements_across_feasible_subsets": 194481
+  },
+  "equal_set_numbers": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "rows": [
+    {
+      "both": 1,
+      "conventional_only": 0,
+      "neither": 0,
+      "skew_only": 0
+    },
+    {
+      "both": 16,
+      "conventional_only": 0,
+      "neither": 0,
+      "skew_only": 0
+    },
+    {
+      "both": 120,
+      "conventional_only": 0,
+      "neither": 0,
+      "skew_only": 0
+    },
+    {
+      "both": 544,
+      "conventional_only": 0,
+      "neither": 0,
+      "skew_only": 16
+    },
+    {
+      "both": 1624,
+      "conventional_only": 0,
+      "neither": 0,
+      "skew_only": 196
+    },
+    {
+      "both": 3264,
+      "conventional_only": 0,
+      "neither": 0,
+      "skew_only": 1104
+    },
+    {
+      "both": 4272,
+      "conventional_only": 48,
+      "neither": 0,
+      "skew_only": 3688
+    },
+    {
+      "both": 3024,
+      "conventional_only": 432,
+      "neither": 336,
+      "skew_only": 7648
+    },
+    {
+      "both": 660,
+      "conventional_only": 636,
+      "neither": 3792,
+      "skew_only": 7782
+    },
+    {
+      "both": 0,
+      "conventional_only": 0,
+      "neither": 11440,
+      "skew_only": 0
+    },
+    {
+      "both": 0,
+      "conventional_only": 0,
+      "neither": 8008,
+      "skew_only": 0
+    },
+    {
+      "both": 0,
+      "conventional_only": 0,
+      "neither": 4368,
+      "skew_only": 0
+    },
+    {
+      "both": 0,
+      "conventional_only": 0,
+      "neither": 1820,
+      "skew_only": 0
+    },
+    {
+      "both": 0,
+      "conventional_only": 0,
+      "neither": 560,
+      "skew_only": 0
+    },
+    {
+      "both": 0,
+      "conventional_only": 0,
+      "neither": 120,
+      "skew_only": 0
+    },
+    {
+      "both": 0,
+      "conventional_only": 0,
+      "neither": 16,
+      "skew_only": 0
+    },
+    {
+      "both": 0,
+      "conventional_only": 0,
+      "neither": 1,
+      "skew_only": 0
+    }
+  ],
+  "scheme": "bit i selects line i, set pairs in way order, rows by subset size 0 through 16",
+  "skew": {
+    "feasible": 33959,
+    "first_such_example": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      10,
+      12
+    ],
+    "infeasible_with_sufficient_total_neighbors": 720,
+    "placements_across_feasible_subsets": 183249
+  },
+  "skew_pairs": [
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "smallest_examples_by_size_then_mask": {
+    "both": [],
+    "conventional_only": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      12
+    ],
+    "neither": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      12
+    ],
+    "skew_only": [
+      0,
+      4,
+      8
+    ]
+  },
+  "totals": {
+    "both": 13525,
+    "conventional_only": 1116,
+    "neither": 30461,
+    "skew_only": 20434
+  }
+}
