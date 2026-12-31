@@ -4,6 +4,29 @@ Explain how processor and memory mechanisms affect the execution of software.
 
 The [adopted review process](ADOPTION.md) includes executable, synthetic examples for overfill-set, require-stall, resolve-lower-level, admit-throughput-sample. The charter below describes intended coverage. Scientific review, qualification and distribution remain open.
 
+## Why did line 0 miss?
+
+Try the [cache lesson](research/cache_example/lesson.md) with Python 3.12.
+Swap the first two accesses. The final miss changes from conflict to capacity
+even though the set mapping and the five distinct lines stay the same.
+
+~~~sh
+python -B -m research.cache_example.model trace 4 2 1 0 2 3 4 0
+python -B -m research.cache_example.model trace 4 2 0 1 2 3 4 0
+~~~
+
+The lesson defines its own mapping and eviction rules. It uses invented
+lines and makes no hardware prediction.
+
+## How does one simulator choose candidate slots?
+
+Read the [research question](research/cache-indexing-01.md),
+[findings](research/cache-indexing-01-findings.md) and
+[review](research/cache-indexing-01-review.md). This separate study
+examines two definitions in one gem5 revision. Both claims are provisional.
+The [coverage snapshot](registry/coverage/snapshots/cache-indexing-01.json)
+records three open leads and no admitted entities.
+
 ## Intended coverage
 
 Cache organization, memory hierarchy, instruction execution, hardware scheduling and conditional performance characteristics.

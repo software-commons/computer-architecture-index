@@ -1,0 +1,10 @@
+{
+  "id": "bab062c69c2c45578f3f769a6e8ad64a",
+  "task": "cache-indexing-01",
+  "origin": "Directed question on generic cache indexing in a single simulator revision. Hypotheses recorded before retrieval.",
+  "recorded_at": "2026-12-31T05:44:27Z",
+  "target": "gem5 v24.1.0.0 conventional set associative indexing",
+  "role": "candidate",
+  "state": "open",
+  "reason": "Check exact implementation definitions and identity. No admission."
+}

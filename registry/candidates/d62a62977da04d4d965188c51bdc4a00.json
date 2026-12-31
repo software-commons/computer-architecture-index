@@ -1,0 +1,10 @@
+{
+  "id": "d62a62977da04d4d965188c51bdc4a00",
+  "task": "cache-indexing-01",
+  "origin": "Directed question on generic cache indexing in a single simulator revision. Hypotheses recorded before retrieval.",
+  "recorded_at": "2026-12-31T05:44:27Z",
+  "target": "same-edition skewed indexing alternative",
+  "role": "challenge",
+  "state": "open",
+  "reason": "Test scope leakage across policies. No admission."
+}

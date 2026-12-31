@@ -1,0 +1,10 @@
+{
+  "id": "b47a7e3baf324594aa04b116d6b0cf6a",
+  "task": "cache-indexing-01",
+  "origin": "https://github.com/gem5/gem5/blob/63d25922a2db14643f132c0f62a224c7f7991c49/src/mem/cache/tags/Tags.py#L53-L62",
+  "discovered_at": "2026-12-31T05:46:06Z",
+  "target": "gem5 TaggedSetAssociative",
+  "role": "incidental comparison",
+  "state": "open",
+  "reason": "The tagged-key implementation needs its own inquiry. Excluded from the generic address-policy candidate and the original population."
+}

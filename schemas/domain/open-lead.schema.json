@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Open Lead",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "task",
+    "origin",
+    "target",
+    "role",
+    "state",
+    "reason"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{32}$",
+      "maxLength": 32
+    },
+    "task": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origin": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "enum": [
+        "candidate",
+        "challenge",
+        "incidental comparison"
+      ]
+    },
+    "state": {
+      "const": "open"
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recorded_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[01][0-9]-[0-3][0-9]T[0-2][0-9]:[0-5][0-9]:[0-5][0-9]Z$",
+      "format": "date-time"
+    },
+    "discovered_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[01][0-9]-[0-3][0-9]T[0-2][0-9]:[0-5][0-9]:[0-5][0-9]Z$",
+      "format": "date-time"
+    }
+  },
+  "oneOf": [
+    {
+      "required": [
+        "recorded_at"
+      ]
+    },
+    {
+      "required": [
+        "discovered_at"
+      ]
+    }
+  ]
+}
