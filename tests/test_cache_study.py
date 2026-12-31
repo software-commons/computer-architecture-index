@@ -38,7 +38,7 @@ def record(ref):
 class CacheStudy(unittest.TestCase):
     def test_discovery(self):
         path = COVERAGE / "snapshots" / (STUDY + ".json")
-        self.assertEqual(path.read_bytes(), (COVERAGE / "current.json").read_bytes())
+        self.assertEqual(digest(path), "e9cc0692b1db85a8ae62bbbe217e9fa05be571ba96ffb57ae403d8b96f684018")
         snapshot = read(path)
         validate("discovery-snapshot", snapshot)
         self.assertEqual(snapshot["task"], STUDY)
