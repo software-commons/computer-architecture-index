@@ -27,6 +27,24 @@ examines two definitions in one gem5 revision. Both claims are provisional.
 The [coverage snapshot](registry/coverage/snapshots/cache-indexing-01.json)
 records three open leads and no admitted entities.
 
+## Can six lines fit in eight slots?
+
+Try the [placement puzzle](research/cache_example/placement.md). Changing
+one line reverses which layout can fit all six. Both layouts allow two
+choices per line. The commands show either a legal assignment or the
+subset that runs out of slots.
+
+~~~sh
+python -B -m research.cache_example.placement 0 1 6 7 8 14
+python -B -m research.cache_example.placement 0 4 6 7 8 14
+~~~
+
+The [follow-up question](research/cache-indexing-02.md) and
+[provisional finding](research/cache-indexing-02-findings.md) examine
+the skewed policy at the same gem5 revision. The puzzle adds its own
+placement rule. No simulator was run. The [second snapshot](registry/coverage/snapshots/cache-indexing-02.json)
+keeps all three leads open.
+
 ## Intended coverage
 
 Cache organization, memory hierarchy, instruction execution, hardware scheduling and conditional performance characteristics.
